@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ngmix-split
-  version: "2.4.1"
+  version: "2.4.2"
 
 recipe:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ recipe:
 
 source:
   url: https://github.com/esheldon/ngmix/archive/v${{ version }}.tar.gz
-  sha256: 2ad9fc4bfc7a1800f3aa1f841f3e6e256b5e0ab8376fcd0dbd44ee62f37f54e4
+  sha256: 797c796c4d6319138743f9d02069b402eb87e9407cdb6e080e5a3ee17c18f9bf
 
 build:
-  number: 2
+  number: 0
   skip: win
 
 outputs:
